@@ -1,0 +1,4 @@
+- Fjern aktuator
+- Liste over sensorer
+- Hent sensor værdi (CO2 og temp)
+- Samlet liste over sensorer og aktuatorer
